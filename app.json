@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Ultron",
+    "slug": "ultron",
+    "version": "0.1.0",
+    "android": {
+      "package": "com.example.ultron"
+    }
+  }
+}
